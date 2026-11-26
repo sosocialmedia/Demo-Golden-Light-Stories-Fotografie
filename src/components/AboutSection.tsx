@@ -5,7 +5,7 @@ export const AboutSection: React.FC = () => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
-    <section id="over-mij" className="bg-white text-[#241C18] py-24 sm:py-32 lg:py-36 border-t border-[#F0EBE3] overflow-hidden">
+    <section id="over-mij" className="bg-white text-[#241C18] py-24 sm:py-32 lg:py-36 scroll-mt-20 overflow-hidden">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-16">
         
         {/* 

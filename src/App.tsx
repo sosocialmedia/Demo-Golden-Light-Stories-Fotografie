@@ -2,13 +2,12 @@ import React, { useEffect } from 'react';
 import { BookingProvider } from './context/BookingContext';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
-import { IntroStorySection } from './components/IntroStorySection';
+import { AboutSection } from './components/AboutSection';
 import { PackagesSection } from './components/PackagesSection';
 import { EditorialPortfolio } from './components/EditorialPortfolio';
 import { LoveStoriesSection } from './components/LoveStoriesSection';
 import { CalendarSection } from './components/CalendarSection';
 import { ClientClosetSection } from './components/ClientClosetSection';
-import { AboutSection } from './components/AboutSection';
 import { ReviewsSection } from './components/ReviewsSection';
 import { Footer } from './components/Footer';
 import { PhotographerAdmin } from './components/PhotographerAdmin';
@@ -35,10 +34,10 @@ export default function App() {
           {/* 1. Cinematic Hero met "The Journey of Love and Life" en pijl */}
           <HeroSection />
 
-          {/* 2. Introductie zoals in Voorbeeld 1: Golden Light Stories Fotografie + Verhaal + Kasteelportret + Bloemenbanner */}
-          <IntroStorySection />
+          {/* 2. Over Mij: Behind the Camera / I'm Nikki */}
+          <AboutSection />
 
-          {/* 2b. Pakketten & Aanbod (direct onder de introductie afbeelding/banner) */}
+          {/* 2b. Pakketten & Aanbod */}
           <PackagesSection />
 
           {/* 3. Portfolio zoals in Voorbeeld 2: DISCOVER MY WORK / Portfolio + 5-foto redactionele layout */}
@@ -52,9 +51,6 @@ export default function App() {
 
           {/* 6. Client Closet: Luxe jurken & outfits om gratis te lenen */}
           <ClientClosetSection />
-
-          {/* 7. Over Mij: Het gezicht en hart achter Golden Light Stories */}
-          <AboutSection />
 
           {/* 8. Liefdevolle reacties & ervaringen van koppels en gezinnen */}
           <ReviewsSection />

@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
           </p>
           <ul className="space-y-2 text-xs text-[#D5C7B8]">
             <li>
-              <a href="#story" className="hover:text-white transition-colors">Over Golden Light</a>
+              <a href="#over-mij" className="hover:text-white transition-colors">Over Mij</a>
             </li>
             <li>
               <a href="#pakketten" className="hover:text-white transition-colors">Pakketten & Aanbod</a>
@@ -63,9 +63,6 @@ export const Footer: React.FC = () => {
             </li>
             <li>
               <a href="#client-closet" className="hover:text-white transition-colors">Client Closet</a>
-            </li>
-            <li>
-              <a href="#over-mij" className="hover:text-white transition-colors">Over Mij</a>
             </li>
             <li className="pt-2 border-t border-white/10">
               <button

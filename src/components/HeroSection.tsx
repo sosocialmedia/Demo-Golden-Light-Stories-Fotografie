@@ -4,7 +4,7 @@ import heroImg from '../assets/images/hero_golden_hour_1789723084074.jpeg';
 
 export const HeroSection: React.FC = () => {
   const scrollToStory = () => {
-    const el = document.querySelector('#story');
+    const el = document.querySelector('#over-mij');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
     }

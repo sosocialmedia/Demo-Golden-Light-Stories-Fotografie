@@ -30,13 +30,12 @@ export const Navbar: React.FC = () => {
   }, [isMenuOpen]);
 
   const navLinks = [
-    { name: 'Over Golden Light', href: '#story', subtitle: 'Het verhaal & herinneringen' },
+    { name: 'Over Mij', href: '#over-mij', subtitle: 'Het gezicht achter de camera' },
     { name: 'Pakketten & Aanbod', href: '#pakketten', subtitle: 'Investering & mogelijkheden' },
     { name: 'Portfolio', href: '#portfolio', subtitle: 'Discover my work' },
     { name: 'Golden Stories', href: '#golden-stories', subtitle: 'Thema shoots & verhalen' },
     { name: 'Afspraak maken', href: '#agenda', subtitle: 'Plan direct jouw fotoshoot' },
     { name: 'Client Closet', href: '#client-closet', subtitle: 'Luxe kleding voor de shoot' },
-    { name: 'Over Mij', href: '#over-mij', subtitle: 'Het gezicht achter de camera' },
     { name: 'Contact', href: '#contact', subtitle: 'Stel een vraag of plan direct' },
   ];
 
