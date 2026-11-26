@@ -44,7 +44,7 @@ import brandingCreatiefPortretImg from '../assets/images/branding_creatief_portr
 export const PHOTOGRAPHER_INFO: CalendarSettings = {
   photographerName: 'Nikki | Golden Light Stories Fotografie',
   email: 'goldenlsphotography@gmail.com',
-  phone: '+31 6 28 95 11 46',
+  phone: '',
   instagramUrl: 'https://www.instagram.com/goldenls_photography/',
   facebookUrl: 'https://www.facebook.com/mylooksbyn',
   city: 'Landgraaf',

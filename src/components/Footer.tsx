@@ -1,5 +1,5 @@
 import React from 'react';
-import { Instagram, Facebook, Mail, Phone, MapPin, FileText } from 'lucide-react';
+import { Instagram, Facebook, Mail, MapPin, FileText } from 'lucide-react';
 import { PHOTOGRAPHER_INFO } from '../data/photographyData';
 import { BrandLogo } from './BrandLogo';
 import { openTermsPdf } from '../utils/pdfDownload';
@@ -96,12 +96,6 @@ export const Footer: React.FC = () => {
               <Mail className="w-4 h-4 text-[#E6C9A2] shrink-0" />
               <a href={`mailto:${PHOTOGRAPHER_INFO.email}`} className="hover:text-white transition-colors">
                 {PHOTOGRAPHER_INFO.email}
-              </a>
-            </p>
-            <p className="flex items-center space-x-2">
-              <Phone className="w-4 h-4 text-[#E6C9A2] shrink-0" />
-              <a href={`tel:${PHOTOGRAPHER_INFO.phone}`} className="hover:text-white transition-colors">
-                {PHOTOGRAPHER_INFO.phone}
               </a>
             </p>
           </div>

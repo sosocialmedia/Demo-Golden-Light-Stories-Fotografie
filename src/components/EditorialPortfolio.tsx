@@ -27,10 +27,10 @@ export const EditorialPortfolio: React.FC = () => {
     },
     {
       id: 'photo-2',
-      url: coupleMeadowImg,
-      alt: 'Liefdevol koppel wandelend door de weide in gouden zonlicht',
-      caption: 'Pure connectie, humor en tederheid voor jullie samen',
-      category: 'Koppels & Liefde',
+      url: '/assets/aistudio/WhatsApp_Image_2026-11-19_at_17.34.09_86ca9fc8.jpeg',
+      alt: 'Close-up van slapende newborn baby in zacht wit rompertje met kant',
+      caption: 'Zachte details en vredige rust in de allereerste dagen',
+      category: 'Newborn & Detail',
     },
     {
       id: 'photo-3',
@@ -41,10 +41,10 @@ export const EditorialPortfolio: React.FC = () => {
     },
     {
       id: 'photo-4',
-      url: '/assets/aistudio/WhatsApp_Image_2026-11-19_at_17.34.09_86ca9fc8.jpeg',
-      alt: 'Close-up van slapende newborn baby in zacht wit rompertje met kant',
-      caption: 'Zachte details en vredige rust in de allereerste dagen',
-      category: 'Newborn & Detail',
+      url: coupleMeadowImg,
+      alt: 'Liefdevol koppel wandelend door de weide in gouden zonlicht',
+      caption: 'Pure connectie, humor en tederheid voor jullie samen',
+      category: 'Koppels & Liefde',
     },
     {
       id: 'photo-5',
