@@ -3,7 +3,6 @@ import { X, ChevronLeft, ChevronRight, Eye } from 'lucide-react';
 import maternityDunesImg from '../assets/images/maternity_dunes_bump_1790850026527.jpeg';
 import coupleMeadowImg from '../assets/images/couple_meadow_sunset_1790850013841.jpeg';
 import motherToddlerImg from '../assets/images/mother_toddler_studio_1790850037968.jpeg';
-import brandingDunesImg from '../assets/images/branding_dunes_dress_1790850055961.jpg';
 import newbornSlapendImg from '../assets/images/newborn_slapend_deken_1792015903947.jpeg';
 
 interface ShowcasePhoto {
@@ -42,10 +41,10 @@ export const EditorialPortfolio: React.FC = () => {
     },
     {
       id: 'photo-4',
-      url: brandingDunesImg,
-      alt: 'Vrouw in zwierige jurk uit de Client Closet in de duinen',
-      caption: 'Elegante jurken en natuurlijke zandtinten die dansen in de wind',
-      category: 'Client Closet & Portret',
+      url: '/assets/aistudio/WhatsApp_Image_2026-11-19_at_17.34.09_86ca9fc8.jpeg',
+      alt: 'Close-up van slapende newborn baby in zacht wit rompertje met kant',
+      caption: 'Zachte details en vredige rust in de allereerste dagen',
+      category: 'Newborn & Detail',
     },
     {
       id: 'photo-5',
