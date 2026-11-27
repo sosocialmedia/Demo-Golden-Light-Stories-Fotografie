@@ -185,6 +185,30 @@ const CLOSET_ITEMS: ClosetItem[] = [
     image: closetRustSkirtImg,
     alt: 'Terracotta rust linnen wikkelblouse en rok uit de Client Closet',
   },
+  {
+    id: 'one-knit-romper',
+    title: 'Gebreide "ONE" Verjaardagstrui',
+    category: 'Baby & Cakesmash • 1 jaar',
+    description: 'Zachte, grofgebreide beige trui met geborduurd "ONE"-detail voor de eerste verjaardag.',
+    image: '/assets/aistudio/image_4fccb50e.png',
+    alt: 'Kindje in beige gebreide ONE trui uit de Client Closet',
+  },
+  {
+    id: 'black-studio-blazer-suit',
+    title: 'Zwart Studio Pak (Blazer & Pantalon)',
+    category: 'Zwangerschap & Dames • Maat S-L',
+    description: 'Stijlvolle zwarte blazer en wijde pantalon voor krachtige, tijdloze zwangerschaps- en brandingportretten.',
+    image: '/assets/aistudio/image_034299ba.png',
+    alt: 'Zwangere vrouw in zwart blazerpak uit de Client Closet',
+  },
+  {
+    id: 'ivory-floral-offshoulder-gown',
+    title: 'Ivoor Off-Shoulder Bloemen Jurk',
+    category: 'Zwangerschap & Dames • Maat S-L',
+    description: 'Elegante aansluitende crèmekleurige off-shoulder maxi-jurk met verfijnde 3D-bloemapplicaties.',
+    image: '/assets/aistudio/image_0320394e.png',
+    alt: 'Zwangere vrouw in ivoorwitte off-shoulder jurk met bloemen uit de Client Closet',
+  },
 ];
 
 export const ClientClosetSection: React.FC = () => {
@@ -260,7 +284,7 @@ export const ClientClosetSection: React.FC = () => {
             style={{ fontFamily: "'Montserrat', system-ui, sans-serif" }}
           >
             Geen keuzestress over outfits voor jullie fotoshoot. In mijn Client Closet vind je
-            een liefdevol samengestelde collectie van 19 zwierige jurken, comfortabele stoffen en warme
+            een liefdevol samengestelde collectie van 22 zwierige jurken, comfortabele stoffen en warme
             natuurtinten die jullie foto’s een tijdloze, dromerige uitstraling geven.
           </p>
 

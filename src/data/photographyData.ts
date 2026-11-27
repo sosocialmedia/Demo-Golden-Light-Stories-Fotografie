@@ -119,7 +119,7 @@ export const PACKAGES: ShootPackage[] = [
     id: 'newborn-pregnancy',
     title: 'Newborn & Pregnancy',
     category: 'zwangerschap',
-    price: '€ 375,- excl. studio',
+    price: '€ 400,- excl. studio',
     deposit: '€ 50,-',
     subtitle: 'Combinatie shoot: 15 zwangerschapsfoto’s + 20 intieme newborn beelden',
     duration: 'Twee afzonderlijke sessies (60 min zwangerschap + 90 min newborn)',
