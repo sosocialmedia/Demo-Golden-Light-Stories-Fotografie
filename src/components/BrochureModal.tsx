@@ -259,7 +259,7 @@ export const BrochureModal: React.FC = () => {
                     className="text-3xl text-[#1A1412] font-light"
                     style={{ fontFamily: "'Bodoni Moda', Georgia, serif" }}
                   >
-                    € 10,-
+                    € 12,50
                   </div>
                   <p className="text-[11px] text-[#685A52]">
                     Per extra zorgvuldig nabewerkt bestand in hoge resolutie zonder watermerk.

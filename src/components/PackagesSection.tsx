@@ -47,7 +47,7 @@ export const PackagesSection: React.FC = () => {
                 Foto&apos;s Bijbestellen
               </h4>
               <p className="text-xs text-[#7A6B62] leading-relaxed">
-                <strong className="text-[#1A1412]">€ 10,-</strong> per stuk • <strong className="text-[#1A1412]">€ 45,-</strong> voor 5 foto&apos;s • <strong className="text-[#1A1412]">€ 85,-</strong> voor 10 foto&apos;s
+                <strong className="text-[#1A1412]">€ 12,50</strong> per stuk • <strong className="text-[#1A1412]">€ 45,-</strong> voor 5 foto&apos;s • <strong className="text-[#1A1412]">€ 85,-</strong> voor 10 foto&apos;s
               </p>
             </div>
           </div>
